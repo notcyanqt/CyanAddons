@@ -1,0 +1,9 @@
+{
+    "name":"Cyan",
+    "author": "Cyan",
+    "entry": "main.js",
+    "version": "1.0.0",
+    "description": "Skyblock QOL", 
+    "requires": ["RequestV2"] 
+  }
+  
