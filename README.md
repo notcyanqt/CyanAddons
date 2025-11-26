@@ -1,0 +1,2 @@
+# CyanAddons
+Skyblock QOL
